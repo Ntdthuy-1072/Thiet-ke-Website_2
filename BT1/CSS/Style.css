@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #0066ff, #00e5ff);
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header a:hover {
+    opacity: 0.7;
+}
+nav ul li a:hover{
+    color: #ffeb3b;
+    scale: 1.1em;/*đổi màu li hiệu ứng */
+}
+
+
+/* MAIN CONTENT */
+.container {
+    text-align: center;
+    background: #efe9f7;
+    padding: 50px 0;
+}
+
+.title {
+    font-size: 32px;
+    color: #5632d4;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.Post {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.Cart {
+    background: white;
+    width: 30%;
+    min-width: 260px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.Cart:hover {
+    transform: translateY(-5px);
+}
+
+.Cart img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.Cart div {
+    padding: 20px;
+    text-align: left;
+}
+
+.Cart h3 {
+    margin-bottom: 10px;
+}
+
+.Cart p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.Cart button {
+    background: #00dbff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.Cart button a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.Cart button:hover {
+    background: #00b4d6;
+}
+
+/* FOOTER */
+footer {
+    background: #2c2c2c;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+    font-size: 14px;
+}

@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.navbar{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+}
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+}
+.navbar nav ul{
+    display: flex;
+    list-style: none;
+    gap:25px;
+}
+.navbar nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.navbar nav ul li a:hover {
+    color: #007bff; /* màu xanh khi rê chuột */
+}
+.lienHe{
+    background-color: rgb(253, 28, 28);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.lienHe:hover{
+    background-color: #007bff;
+}
+
+.Page_1{
+    height: 100vh;
+    background-color: white;
+    text-align: center;
+    padding: 150px 50px;
+
+}
+.Page_1 h1{
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.Page_1 h3 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.Khampha {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.Khampha:hover {
+    background-color: #3395ff;
+}
+.Page_2 {
+    background-color: #f5f5f5; /* nền xám nhạt */
+    padding: 60px 0;
+    text-align: center;
+}
+
+.title_2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+
+.Post {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap; /* Cho phép xuống hàng nếu màn hình nhỏ */
+}
+
+.Cart {
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.Cart:hover {
+    transform: translateY(-5px);
+}
+
+.Cart img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.Cart h3 {
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.Cart p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.Cart a {
+    display: inline-block;
+    text-decoration: none;
+    color: #007bff;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.Cart a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 0;
+    flex-wrap: wrap;
+}
+
+.footer_1 h4,
+.footer_2 h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.footer_2 p a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer_2 p a:hover {
+    text-decoration: underline;
+}
+.footer_1 p,
+.footer_2 p {
+    margin: 6px 0;
+}
+/* RESPONSIVE (TỰ THU GỌN) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .Post {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Cart {
+        width: 80%;
+    }
+}
