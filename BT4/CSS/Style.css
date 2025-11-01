@@ -1,0 +1,142 @@
+.container{
+    max-width: 90%;
+    margin: auto;/*chia đều và đưa vào giữa*/
+}
+.header .topbar img{
+    width: 150px;
+    height: 40px;
+
+}
+nav ul li{
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+}
+.header{
+    display: flex;
+    flex-direction: column;
+    gap:10px;/*khoảng cách  giữ 2 thẻ con trong flex box*/
+}
+.topbar{
+    display:flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+.header-right{
+    flex-grow: 2;
+    display:flex;
+    align-items: center;
+}
+.search-bar input{
+    width: 300px;
+    border-radius: 10px;
+    line-height: 20px;
+    border: none;
+    background-color: #c4c4d4;
+    padding-left: 30px;
+}
+.search-input{
+    position: relative;
+}
+.input-left{
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.input-right{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform:translateY(-50%) ;
+}
+.search-bar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.nav-icons ul li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.nav-icons ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nav-icons ul li i{
+    color: red;
+}
+.main-nav ul li i{
+    color: rgb(240, 135, 135);
+}
+.main-nav ul li a{
+    color: #000;
+}
+.main-nav ul li{
+    gap :10px;
+}
+.main-nav ul{
+    display: flex;
+    gap: 40px;
+}
+/*Content*/
+.content{
+    margin-top:30px ;
+    display: flex;
+    gap: 10px;
+
+}
+.container img{
+    width: 200px;
+    height:200px ;
+}
+.card{
+    width: 250px;
+}
+/*FOOTER*/
+.footer {
+  display: flex;
+  margin-top: 40px;
+  gap: 50px;
+}
+.footer-logo img{
+    width: 150px;
+    height: 40px;
+}
+.footer a{
+    text-decoration: none;
+    color: black;
+}
+.phone{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.gmail{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.footer-services{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.footer-supported{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.footer-column a {
+  text-decoration: none;
+  color: #000;
+
+}
+
+
+
+
+
